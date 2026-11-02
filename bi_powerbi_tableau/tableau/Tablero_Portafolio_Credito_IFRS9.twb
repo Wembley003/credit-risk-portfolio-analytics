@@ -1,0 +1,5 @@
+﻿<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2024.1.0' version='18.1'>
+  <datasources><datasource caption='Fact_Cartera_IFRS9_RollRates' inline='true' name='federated.credit_ifrs9' version='18.1'><connection class='federated'><named-connections><named-connection caption='Fact_Cartera_IFRS9_RollRates' name='textscan.credit'><connection class='textscan' directory='../datasets_estrella' filename='Fact_Cartera_IFRS9_RollRates.csv' /></named-connection></named-connections></connection></datasource></datasources>
+  <worksheets><worksheet name='1_Descomposicion_EL_PD_LGD_EAD'><table /></worksheet><worksheet name='2_Matriz_Transicion_RollRates'><table /></worksheet><worksheet name='3_Curvas_Vintage_Cosechas'><table /></worksheet></worksheets>
+</workbook>

@@ -1,0 +1,4 @@
+﻿Exposicion Total EAD (MUSD) = SUM(Fact_Cartera_IFRS9_RollRates[EAD_Exposicion_MUSD])
+Perdida Esperada IFRS 9 (MUSD) = SUMX(Fact_Cartera_IFRS9_RollRates, Fact_Cartera_IFRS9_RollRates[EAD_Exposicion_MUSD] * Fact_Cartera_IFRS9_RollRates[PD_Prob_Incumplimiento] * Fact_Cartera_IFRS9_RollRates[LGD_Severidad_Perdida])
+PD Ponderada por EAD (%) = DIVIDE(SUMX(Fact_Cartera_IFRS9_RollRates, Fact_Cartera_IFRS9_RollRates[EAD_Exposicion_MUSD] * Fact_Cartera_IFRS9_RollRates[PD_Prob_Incumplimiento]), [Exposicion Total EAD (MUSD)], 0)
+Indice Cartera Etapa 3 (NPL %) = DIVIDE(CALCULATE([Exposicion Total EAD (MUSD)], Fact_Cartera_IFRS9_RollRates[Etapa_IFRS9] = "Stage_3_NonPerforming"), [Exposicion Total EAD (MUSD)], 0)
