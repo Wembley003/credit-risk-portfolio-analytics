@@ -1,7 +1,10 @@
-﻿Cosecha_Originacion,Segmento_Cartera,Etapa_IFRS9,Bucket_Morosidad,EAD_Exposicion_MUSD,PD_Prob_Incumplimiento,LGD_Severidad_Perdida,EL_Perdida_Esperada_MUSD,Tasa_Roll_Rate_Siguiente_Bucket,PSI_Estabilidad_Poblacional
-2026-Q1,Corporativo_Estructurado,Stage_1_Performing,00_Corriente,1850.00,0.0125,0.3800,8.7875,0.0210,0.042
-2026-Q1,Corporativo_Estructurado,Stage_2_Underperforming,01_DPD_30_59,240.00,0.0850,0.4200,8.5680,0.1450,0.068
-2026-Q1,Corporativo_Estructurado,Stage_3_NonPerforming,03_DPD_90_Mas,65.00,1.0000,0.5500,35.7500,0.8800,0.091
-2026-Q2,Empresarial_PyME,Stage_1_Performing,00_Corriente,920.00,0.0240,0.4500,9.9360,0.0380,0.055
-2026-Q2,Empresarial_PyME,Stage_2_Underperforming,02_DPD_60_89,115.00,0.1650,0.4800,9.1080,0.2950,0.112
-2026-Q2,Empresarial_PyME,Stage_3_NonPerforming,03_DPD_90_Mas,48.00,1.0000,0.6200,29.7600,0.9100,0.134
+Cosecha_Originacion,Segmento_Cartera,Etapa_IFRS9,Bucket_Morosidad,EAD_Exposicion_MUSD,PD_Prob_Incumplimiento,LGD_Severidad_Perdida,EL_Perdida_Esperada_MUSD
+2007-2018,NEAR_PRIME,Stage_1_Performing,00_Corriente,226.5525,0.2452,0.4663,25.9072
+2007-2018,NEAR_PRIME,Stage_2_Underperforming,01_DPD_16_120,9.4182,0.2452,0.4663,1.077
+2007-2018,NEAR_PRIME,Stage_3_NonPerforming,03_DPD_90_Mas,80.1121,1.0,0.4663,37.3573
+2007-2018,PRIME,Stage_1_Performing,00_Corriente,275.261,0.1027,0.4519,12.7769
+2007-2018,PRIME,Stage_2_Underperforming,01_DPD_16_120,3.7516,0.1027,0.4519,0.1741
+2007-2018,PRIME,Stage_3_NonPerforming,03_DPD_90_Mas,32.0738,1.0,0.4519,14.4948
+2007-2018,SUBPRIME,Stage_1_Performing,00_Corriente,53.6584,0.3897,0.4639,9.6995
+2007-2018,SUBPRIME,Stage_2_Underperforming,01_DPD_16_120,3.4673,0.3897,0.4639,0.6268
+2007-2018,SUBPRIME,Stage_3_NonPerforming,03_DPD_90_Mas,37.254,1.0,0.4639,17.2809
